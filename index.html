@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AKONE: shooter musical multijugador en 3D</title>
+<meta name="description" content="AKONE es un shooter musical multijugador en 3D de LevaDev. Beta online abierta, gratis en itch.io para navegador y Android. Crea tu cuenta para guardar tu progreso.">
+<meta name="theme-color" content="#080A2E">
+<meta property="og:title" content="AKONE: shooter musical multijugador en 3D">
+<meta property="og:description" content="¡Akonéctate al Akoverso! Beta online abierta, gratis en itch.io.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://pascualfort.github.io/akone/img/shot1.webp">
+<meta property="og:url" content="https://pascualfort.github.io/akone/">
+<link rel="preload" href="fonts/chakra-petch-latin-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/chakra-petch-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+<a class="skip" href="#principal">Saltar al contenido</a>
+
+<header class="top">
+  <div class="top__in">
+    <a class="top__logo" href="#principal"><img src="img/logo.webp" alt="AKONE, inicio" width="1131" height="225"></a>
+    <nav class="top__nav" aria-label="Secciones">
+      <a href="#personajes">Personajes</a>
+      <a href="#modos">Modos</a>
+      <a href="#gameplay">Gameplay</a>
+      <a href="#controles">Controles</a>
+    </nav>
+    <a class="btn btn--small" href="#registro"><span>Crear cuenta</span></a>
+  </div>
+</header>
+
+<main id="principal">
+
+  <section class="hero" aria-labelledby="titulo">
+    <div class="wrap hero__in">
+      <div class="hero__text">
+        <h1 id="titulo" class="hero__logo"><img src="img/logo.webp" alt="AKONE" width="1131" height="225"></h1>
+        <p class="hero__kind">Shooter musical multijugador en 3D</p>
+        <p class="hero__tag">¡Akonéctate al Akoverso!</p>
+        <div class="hero__cta">
+          <a class="btn" href="https://levadev.itch.io/akone"><span>Jugar gratis en itch.io</span></a>
+          <a class="btn btn--ghost" href="#registro"><span>Crear cuenta</span></a>
+        </div>
+        <p class="hero__note">Beta online abierta. Se juega en el navegador o en Android, gratis o pagando lo que quieras.</p>
+      </div>
+      <div class="hero__art" aria-hidden="true">
+        <div class="cube"><span class="cube__back"></span><span class="cube__front"></span></div>
+        <img src="img/akone.webp" alt="" width="702" height="720" fetchpriority="high">
+      </div>
+    </div>
+    <div class="floor" aria-hidden="true"></div>
+  </section>
+
+  <section id="personajes" class="sect chars" aria-labelledby="chars-h">
+    <div class="wrap">
+      <h2 id="chars-h">Elige personaje</h2>
+      <p class="lead">Cinco personajes, cada uno con su estilo musical: la música cambia según a quién lleves.</p>
+
+      <div class="tabs" role="tablist" aria-label="Personajes" hidden>
+        <button class="tab" role="tab" id="tab-akone" aria-controls="p-akone" data-acc="#2DE2FF" style="--c:#2DE2FF" aria-selected="true"><span>AKONE</span><small>Dubstep</small></button>
+        <button class="tab" role="tab" id="tab-akolosus" aria-controls="p-akolosus" data-acc="#C06BFF" style="--c:#C06BFF" aria-selected="false" tabindex="-1"><span>AKOLOSUS</span><small>Minimal</small></button>
+        <button class="tab" role="tab" id="tab-akonda" aria-controls="p-akonda" data-acc="#A4FF3C" style="--c:#A4FF3C" aria-selected="false" tabindex="-1"><span>AKONDA</span><small>Acid</small></button>
+        <button class="tab" role="tab" id="tab-akorygon" aria-controls="p-akorygon" data-acc="#FF5CE1" style="--c:#FF5CE1" aria-selected="false" tabindex="-1"><span>AKORYGON</span><small>Psy-Trance</small></button>
+        <button class="tab" role="tab" id="tab-akonex" aria-controls="p-akonex" data-acc="#FF4458" style="--c:#FF4458" aria-selected="false" tabindex="-1"><span>AKONE-X</span><small>Techno</small></button>
+      </div>
+
+      <div class="char" id="p-akone" role="tabpanel" aria-labelledby="tab-akone" style="--c:#2DE2FF">
+        <div class="char__stage"><img src="img/akone.webp" alt="AKONE, figura alargada de cabeza blanca y cuerpo cian con dos cañones en las manos" width="702" height="720" loading="lazy"></div>
+        <div class="char__info">
+          <h3>AKONE</h3>
+          <p class="char__role">Especialista en distancia.</p>
+          <p class="char__genre">Música: <b>Dubstep</b></p>
+        </div>
+      </div>
+
+      <div class="char" id="p-akolosus" role="tabpanel" aria-labelledby="tab-akolosus" style="--c:#C06BFF">
+        <div class="char__stage"><img src="img/akolosus.webp" alt="AKOLOSUS, coloso azul oscuro con garras y bordes magenta" width="618" height="686" loading="lazy"></div>
+        <div class="char__info">
+          <h3>AKOLOSUS</h3>
+          <p class="char__role">Tanque de cuerpo a cuerpo.</p>
+          <p class="char__genre">Música: <b>Minimal</b></p>
+        </div>
+      </div>
+
+      <div class="char" id="p-akonda" role="tabpanel" aria-labelledby="tab-akonda" style="--c:#A4FF3C">
+        <div class="char__stage"><img src="img/akonda.webp" alt="AKONDA, figura encapuchada con bordes verde ácido y brazos amarillos" width="536" height="552" loading="lazy"></div>
+        <div class="char__info">
+          <h3>AKONDA</h3>
+          <p class="char__role">Veneno, teletransporte e invisibilidad.</p>
+          <p class="char__genre">Música: <b>Acid</b></p>
+        </div>
+      </div>
+
+      <div class="char" id="p-akorygon" role="tabpanel" aria-labelledby="tab-akorygon" style="--c:#FF5CE1">
+        <div class="char__stage"><img src="img/akorygon.webp" alt="AKORYGON, figura violeta de cabeza blanca que lanza una esfera de energía" width="325" height="511" loading="lazy"></div>
+        <div class="char__info">
+          <h3>AKORYGON</h3>
+          <p class="char__role">Poderes mentales, vuelo y portales.</p>
+          <p class="char__genre">Música: <b>Psy-Trance</b></p>
+        </div>
+      </div>
+
+      <div class="char" id="p-akonex" role="tabpanel" aria-labelledby="tab-akonex" style="--c:#FF4458">
+        <div class="char__stage"><img src="img/akonex.webp" alt="AKONE-X, figura azul oscuro con grandes garras curvas y bordes rojos" width="543" height="546" loading="lazy"></div>
+        <div class="char__info">
+          <h3>AKONE-X</h3>
+          <p class="char__role">Garras agresivas.</p>
+          <p class="char__genre">Música: <b>Techno</b></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="modos" class="sect" aria-labelledby="modos-h">
+    <div class="wrap">
+      <h2 id="modos-h">Qué hay en la beta</h2>
+      <div class="panel lobby">
+        <dl>
+          <div><dt>Modos</dt><dd>FFA (todos contra todos), CTF (captura la bandera) y Team Battle (por equipos)</dd></div>
+          <div><dt>Mapas</dt><dd>4</dd></div>
+          <div><dt>Akomorphosys</dt><dd>Sistema de transformación</dd></div>
+          <div><dt>Akower-Ups</dt><dd>6</dd></div>
+          <div><dt>Bots</dt><dd>Configurables</dd></div>
+          <div><dt>Dónde jugar</dt><dd>En el navegador (HTML5) o en Android (APK de unos 229 MB)</dd></div>
+          <div><dt>Precio</dt><dd>Gratis, o lo que quieras pagar en itch.io</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section id="gameplay" class="sect" aria-labelledby="gp-h">
+    <div class="wrap">
+      <h2 id="gp-h">Dentro del juego</h2>
+      <div class="media">
+        <figure class="shot shot--wide">
+          <img src="img/shot1.webp" srcset="img/shot1-640.webp 640w, img/shot1.webp 1280w" sizes="(min-width: 900px) 760px, 100vw" alt="Partida en una arena de neón: el jugador consigue una triple baja mientras los marcadores muestran la energía Akower" width="1280" height="721" loading="lazy">
+          <figcaption>Una arena en plena partida.</figcaption>
+        </figure>
+        <figure class="shot">
+          <picture>
+            <source media="(prefers-reduced-motion: reduce)" srcset="img/gameplay-1-still.webp">
+            <img src="img/gameplay-1.webp" alt="Clip de gameplay: dos personajes se disparan en una arena de neón" width="250" height="150" loading="lazy">
+          </picture>
+          <figcaption>Clip de combate.</figcaption>
+        </figure>
+        <figure class="shot">
+          <picture>
+            <source media="(prefers-reduced-motion: reduce)" srcset="img/gameplay-2-still.webp">
+            <img src="img/gameplay-2.webp" alt="Clip de gameplay: un personaje avanza por un pasillo iluminado hacia un rival" width="250" height="150" loading="lazy">
+          </picture>
+          <figcaption>Clip por los pasillos.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="img/menu.webp" alt="Menú principal de AKONE: partida rápida, crear Akobattle, tutorial, perfil y botón de login" width="1026" height="712" loading="lazy">
+          <figcaption>El menú principal.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="img/tutorial.webp" alt="Tutorial de AKONE: el guía AKO da la bienvenida junto a AKONE sobre una rejilla de neón" width="1026" height="652" loading="lazy">
+          <figcaption>El tutorial.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="img/shot2.webp" srcset="img/shot2-640.webp 640w, img/shot2.webp 1280w" sizes="(min-width: 900px) 380px, 100vw" alt="Sala de configuración de jugador: elección de equipo azul o naranja y de personaje" width="1280" height="720" loading="lazy">
+          <figcaption>La sala antes de la partida.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="controles" class="sect" aria-labelledby="ctl-h">
+    <div class="wrap">
+      <h2 id="ctl-h">Controles</h2>
+      <ul class="keys">
+        <li><span class="caps"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span><span>Moverse</span></li>
+        <li><span class="caps"><kbd>Shift</kbd></span><span>Caminar</span></li>
+        <li><span class="caps"><kbd>Q</kbd><kbd>E</kbd><kbd>F</kbd><kbd>Ctrl</kbd><kbd>Espacio</kbd></span><span>Habilidades</span></li>
+        <li><span class="caps"><kbd>Ratón</kbd></span><span>Atacar</span></li>
+        <li><span class="caps"><kbd>O</kbd></span><span>Opciones</span></li>
+        <li><span class="caps"><kbd>Tab</kbd></span><span>Puntuación</span></li>
+        <li><span class="caps"><kbd>º</kbd></span><span>Chat</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="registro" class="sect signup" aria-labelledby="reg-h">
+    <div class="wrap signup__in">
+      <div class="signup__intro">
+        <h2 id="reg-h">Crear cuenta</h2>
+        <p>Con una cuenta de AKONE tu progreso se guarda en la nube. Regístrate aquí y después inicia sesión desde el juego.</p>
+        <p><a class="textlink" href="https://levadev.itch.io/akone">¿Aún no lo tienes? Juega gratis en itch.io</a></p>
+      </div>
+
+      <div class="panel form-panel">
+        <form id="signupForm" novalidate>
+          <label for="username">Nombre de jugador <span class="req" aria-hidden="true">*</span></label>
+          <input type="text" id="username" required maxlength="20" autocomplete="nickname" aria-describedby="userHint">
+          <div id="userHint" class="hint"></div>
+
+          <label for="email">Correo electrónico <span class="req" aria-hidden="true">*</span></label>
+          <input type="email" id="email" required autocomplete="email" aria-describedby="emailHint">
+          <div id="emailHint" class="hint"></div>
+
+          <label for="password">Contraseña (mín. 8 caracteres) <span class="req" aria-hidden="true">*</span></label>
+          <input type="password" id="password" required minlength="8" autocomplete="new-password" aria-describedby="passHint">
+          <div id="passHint" class="hint"></div>
+
+          <label for="password2">Repite la contraseña <span class="req" aria-hidden="true">*</span></label>
+          <input type="password" id="password2" required minlength="8" autocomplete="new-password" aria-describedby="pass2Hint">
+          <div id="pass2Hint" class="hint"></div>
+
+          <label class="check">
+            <input type="checkbox" id="newsletter">
+            <span>Quiero recibir novedades y actualizaciones de AKONE por correo (opcional).</span>
+          </label>
+
+          <p class="reqnote"><span class="req" aria-hidden="true">*</span> Campo obligatorio</p>
+
+          <button type="submit" id="btn" class="btn btn--submit">Registrarme</button>
+        </form>
+        <div id="msg" role="status" aria-live="polite"></div>
+        <p class="after">Al registrarte aceptas guardar tu progreso en la nube. Cuando termines, vuelve al juego para iniciar sesión.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <img src="img/logo.webp" alt="" width="1131" height="225" loading="lazy">
+    <p>AKONE es un juego de <a href="https://levadev.itch.io">LevaDev</a>, hecho con Unity. <a href="https://levadev.itch.io/akone">Juega en itch.io</a>.</p>
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+<script src="js/signup.js" defer></script>
+</body>
+</html>
