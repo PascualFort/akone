@@ -1,0 +1,18 @@
+# AKONE
+
+> AKONE es un shooter musical multijugador en 3D de LevaDev, en beta online abierta. Se juega gratis (o pagando lo que quieras) en el navegador y en Android desde itch.io. Lema: «¡Akonéctate al Akoverso!»
+
+## El juego
+
+- Cinco personajes, cada uno con su estilo musical: AKONE (Dubstep, especialista en distancia), AKOLOSUS (Minimal, tanque cuerpo a cuerpo), AKONDA (Acid, veneno, teletransporte e invisibilidad), AKORYGON (Psy-Trance, poderes mentales, vuelo y portales) y AKONE-X (Techno, garras).
+- Modos: FFA (todos contra todos), CTF (captura la bandera) y Team Battle (por equipos).
+- 4 mapas, transformación Akomorphosys, 6 Akower-Ups y bots configurables.
+- Plataformas: navegador (HTML5) y Android (APK de unos 229 MB). Hecho con Unity.
+- Controles: WASD moverse, Shift caminar, Q E F Ctrl Espacio habilidades, ratón atacar, O opciones, Tab puntuación, º chat.
+
+## Enlaces
+
+- [Web oficial](https://akone.net/): personajes, modos, gameplay, controles y registro de cuenta.
+- [Jugar en itch.io](https://levadev.itch.io/akone): descarga y versión de navegador.
+- [LevaDev en itch.io](https://levadev.itch.io): el estudio que lo crea.
+- [Crear cuenta](https://akone.net/#registro): la cuenta guarda el progreso en la nube; después se inicia sesión desde el juego.

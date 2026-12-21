@@ -300,3 +300,16 @@ kbd {
   .btn::before, .tab::before { transition: background-color .15s ease, border-color .15s ease; }
   .lobby dt, .hero__tag, a { transition: color .25s ease; }
 }
+
+/* Cookie notice */
+.consent {
+  position: fixed; z-index: 50; left: var(--gutter); right: var(--gutter); bottom: 16px;
+  max-width: 640px; margin-inline: auto; padding: 18px 20px;
+  background: var(--consola); border: 1px solid var(--trazo);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, .55);
+  font-size: .9rem; line-height: 1.45; color: var(--hielo);
+}
+.consent[hidden] { display: none; }
+.consent p { margin: 0 0 12px; }
+.consent__btns { display: flex; flex-wrap: wrap; gap: 10px; }
+.foot__legal { width: 100%; font-size: .85rem; }
