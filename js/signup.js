@@ -189,7 +189,7 @@ form.addEventListener("submit", async (e) => {
     await checkPlayerName(playerName);
     await checkEmail(email);
 
-    const res = await fetch(`${SUPABASE_URL}/auth/v1/signup`, {
+    const res = await fetch(`${SUPABASE_URL}/auth/v1/signup?redirect_to=${encodeURIComponent("https://akone.net/confirmar.html")}`, {
       method: "POST",
       headers: {
         "apikey": ANON_KEY,

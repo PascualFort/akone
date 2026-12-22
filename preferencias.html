@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Configuración de cuenta | AKONE</title>
+<meta name="description" content="Configura tu cuenta de AKONE: novedades por correo, contraseña y correo electrónico.">
+<meta name="theme-color" content="#080A2E">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="stylesheet" href="css/style.css?v=2">
+<!-- Sin Google Analytics a propósito: la dirección de esta página puede llevar un token de acceso. -->
+</head>
+<body>
+<a class="skip" href="#principal">Saltar al contenido</a>
+
+<header class="top">
+  <div class="top__in">
+    <a class="top__logo" href="/"><img src="img/logo.webp" alt="AKONE, inicio" width="1131" height="225"></a>
+  </div>
+</header>
+
+<main id="principal" class="wrap account">
+  <h1>Configuración de cuenta</h1>
+  <div class="panel form-panel form">
+    <!-- Modo 1: baja desde el enlace del correo -->
+    <div id="unsubView" class="hidden">
+      <p>Pulsa el botón para dejar de recibir novedades de AKONE por correo.</p>
+      <button type="button" id="unsubBtn" class="btn btn--submit">Darme de baja</button>
+    </div>
+
+    <!-- Modo 2: inicio de sesión -->
+    <div id="loginView" class="hidden">
+      <form id="loginForm" novalidate>
+        <label for="email">Correo electrónico</label>
+        <input type="email" id="email" required autocomplete="email">
+        <label for="password">Contraseña</label>
+        <input type="password" id="password" required autocomplete="current-password">
+        <button type="submit" id="loginBtn" class="btn btn--submit">Iniciar sesión</button>
+      </form>
+      <button type="button" id="forgotLink" class="linkbtn">¿Has olvidado tu contraseña?</button>
+
+      <div id="forgotView" class="hidden">
+        <h2>Recuperar contraseña</h2>
+        <label for="forgotEmail">Correo electrónico de tu cuenta</label>
+        <input type="email" id="forgotEmail" autocomplete="email">
+        <button type="button" id="forgotBtn" class="btn btn--submit">Enviar enlace</button>
+        <button type="button" id="backToLogin" class="linkbtn">Volver al inicio de sesión</button>
+      </div>
+    </div>
+
+    <!-- Modo 2: gestión de la cuenta -->
+    <div id="prefsView" class="hidden">
+      <section class="account__box">
+        <h2>Novedades</h2>
+        <label class="check">
+          <input type="checkbox" id="optIn">
+          <span>Quiero recibir por correo novedades y actualizaciones de AKONE.</span>
+        </label>
+        <p id="optInInfo" class="account__note"></p>
+      </section>
+
+      <section class="account__box">
+        <h2>Cambiar contraseña</h2>
+        <label for="curPass">Contraseña actual</label>
+        <input type="password" id="curPass" autocomplete="current-password">
+        <label for="newPass">Nueva contraseña (mín. 8 caracteres)</label>
+        <input type="password" id="newPass" minlength="8" autocomplete="new-password">
+        <label for="newPass2">Repite la nueva contraseña</label>
+        <input type="password" id="newPass2" minlength="8" autocomplete="new-password">
+        <button type="button" id="passBtn" class="btn btn--ghost btn--submit">Cambiar contraseña</button>
+      </section>
+
+      <section class="account__box">
+        <h2>Cambiar correo electrónico</h2>
+        <p class="account__note">Correo actual: <strong id="currentEmail"></strong></p>
+        <label for="newEmail">Nuevo correo electrónico</label>
+        <input type="email" id="newEmail" autocomplete="email">
+        <p class="account__note">Recibirás un enlace de confirmación en el correo actual y en el nuevo. El cambio se aplica cuando confirmes ambos.</p>
+        <button type="button" id="emailBtn" class="btn btn--ghost btn--submit">Cambiar correo</button>
+      </section>
+
+      <button id="logoutBtn" class="linkbtn" type="button">Cerrar sesión</button>
+    </div>
+
+    <div id="msg" role="status" aria-live="polite"></div>
+    <p class="after">Puedes cambiar esta configuración cuando quieras. Consulta nuestra Política de Privacidad para ejercer tus derechos.</p>
+    <noscript><p>Activa JavaScript para configurar tu cuenta.</p></noscript>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <img src="img/logo.webp" alt="" width="1131" height="225" loading="lazy">
+    <p><a href="/">Volver a AKONE</a></p>
+  </div>
+</footer>
+
+<script src="js/preferencias.js" defer></script>
+</body>
+</html>
