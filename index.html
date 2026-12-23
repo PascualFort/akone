@@ -70,6 +70,7 @@
   <div class="top__in">
     <a class="top__logo" href="#principal"><img src="img/logo.webp" alt="AKONE, inicio" width="1131" height="225"></a>
     <nav class="top__nav" aria-label="Secciones">
+      <a href="#jugar">Jugar</a>
       <a href="#personajes">Personajes</a>
       <a href="#modos">Modos</a>
       <a href="#gameplay">Gameplay</a>
@@ -88,7 +89,8 @@
         <p class="hero__kind">Shooter musical multijugador en 3D</p>
         <p class="hero__tag">¡Akonéctate al Akoverso!</p>
         <div class="hero__cta">
-          <a class="btn" href="https://levadev.itch.io/akone"><span>Jugar gratis en itch.io</span></a>
+          <a class="btn" href="#jugar"><span>Jugar ahora</span></a>
+          <!--<a class="btn" href="https://levadev.itch.io/akone"><span>Jugar gratis en itch.io</span></a>-->
           <a class="btn btn--ghost" href="#registro"><span>Crear cuenta</span></a>
         </div>
         <p class="hero__note">Beta online abierta. Se juega en el navegador o en Android, gratis o pagando lo que quieras.</p>
@@ -100,6 +102,53 @@
     </div>
     <div class="floor" aria-hidden="true"></div>
   </section>
+
+  <section id="jugar" class="sect game-section" aria-labelledby="game-title">
+  <div class="wrap">
+
+    <h2 id="game-title">Juega a AKONE</h2>
+
+    <p class="lead">
+      ¡Akonéctate al Akoverso! Entra directamente al juego desde aquí.
+    </p>
+
+    <div class="game-player" id="gamePlayer">
+
+      <div class="game-player__bar">
+        <span>AKONE · BETA ONLINE</span>
+
+        <button
+          type="button"
+          class="btn btn--small"
+          id="gameFullscreen"
+          aria-pressed="false"
+        >
+          Pantalla completa
+        </button>
+      </div>
+
+      <div class="game-player__frame">
+        <iframe
+          id="akoneGame"
+          src="https://itch.io/embed-upload/21800086?color=000000"
+          title="Jugar a AKONE"
+          allowfullscreen
+          allow="fullscreen; autoplay; gamepad"
+          loading="lazy"
+        ></iframe>
+      </div>
+
+    </div>
+
+    <p class="game-player__note">
+      Si tienes problemas para iniciar el juego,
+      <a href="https://levadev.itch.io/akone" target="_blank" rel="noopener noreferrer">
+        ábrelo directamente en itch.io
+      </a>.
+    </p>
+
+  </div>
+</section>
 
   <section id="personajes" class="sect chars" aria-labelledby="chars-h">
     <div class="wrap">
@@ -286,5 +335,6 @@
 <script src="js/consent.js" defer></script>
 <script src="js/main.js" defer></script>
 <script src="js/signup.js?v=2" defer></script>
+<script src="js/game.js" defer></script>
 </body>
 </html>
