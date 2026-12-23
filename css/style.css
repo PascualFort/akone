@@ -339,9 +339,13 @@ kbd {
   scroll-margin-top: 80px;
 }
 
+.game-section .wrap {
+  max-width: 1600px;
+}
+
 .game-player {
   width: 100%;
-  max-width: 1400px;
+  max-width: none;
   margin: 32px auto 0;
   overflow: hidden;
   border: 1px solid rgba(45, 226, 255, 0.35);
@@ -359,6 +363,7 @@ kbd {
 }
 
 .game-player__frame {
+  display: block;
   width: 100%;
   aspect-ratio: 1024 / 740;
   background: #000;
@@ -366,22 +371,12 @@ kbd {
 
 .game-player__frame iframe {
   display: block;
-  width: 100%;
-  height: 100%;
+  width: 100% !important;
+  height: 100% !important;
   border: 0;
 }
 
-.game-player__note {
-  margin-top: 16px;
-  text-align: center;
-  font-size: 0.9rem;
-}
-
-.game-player__note a {
-  color: #2DE2FF;
-}
-
-/* Adaptación móvil */
+/* Móviles */
 
 @media (max-width: 600px) {
   .game-player__frame {
@@ -391,7 +386,6 @@ kbd {
   }
 
   .game-player__bar {
-    padding: 10px;
     font-size: 0.8rem;
   }
 }
